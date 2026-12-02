@@ -32,6 +32,6 @@ def pca(data: np.ndarray, k: int) -> np.ndarray:
             if np.abs(final_vectors[j, i]) > 1e-10:  # проверка величины по условию.
                 if final_vectors[j, i] < 0:
                     final_vectors[:, i] *= -1
-                    break
+                break
 
     return np.round(final_vectors, 4)

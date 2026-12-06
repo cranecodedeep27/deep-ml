@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:06:39.077Z",
+  "generated_at": "2026-12-06T09:11:44.105Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-12-06T08:06:39.333Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:77": {
+      "kind": "problem",
+      "id": "77",
+      "title": "Calculate Performance Metrics for a Classification Model",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/77",
+      "path": "problems/0077-calculate-performance-metrics-for-a-classification-model",
+      "first_solved_at": "2026-12-06T09:11:44.121Z",
+      "last_pushed_at": "2026-12-06T09:11:44.121Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }

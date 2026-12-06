@@ -12,5 +12,6 @@ def confusion_matrix(data):
             FP += 1
         elif data[i] == [0, 0]:  # TN
             TN += 1
+    # создадим матрицу с подсчитанными значениями, которую будем возвращать.
     conf_m = [[TP, FN], [FP, TN]]
     return conf_m

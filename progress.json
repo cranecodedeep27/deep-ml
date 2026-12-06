@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:01:09.679Z",
+  "generated_at": "2026-12-06T05:03:05.374Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -296,9 +296,9 @@
       "url": "https://www.deep-ml.com/problems/75",
       "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
       "first_solved_at": "2026-12-06T05:01:08.714Z",
-      "last_pushed_at": "2026-12-06T05:01:08.714Z",
+      "last_pushed_at": "2026-12-06T05:03:04.901Z",
       "language": "python",
-      "lines": 16
+      "lines": 17
     }
   }
 }

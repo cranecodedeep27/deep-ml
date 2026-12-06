@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:11:44.105Z",
+  "generated_at": "2026-12-06T16:39:04.048Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -364,6 +364,19 @@
       "last_pushed_at": "2026-12-06T09:11:44.121Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2026-12-06T16:39:03.834Z",
+      "last_pushed_at": "2026-12-06T16:39:03.834Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }

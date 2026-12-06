@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:04:04.318Z",
+  "generated_at": "2026-12-06T08:06:39.077Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -348,9 +348,9 @@
       "url": "https://www.deep-ml.com/problems/61",
       "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
       "first_solved_at": "2026-12-06T08:04:03.382Z",
-      "last_pushed_at": "2026-12-06T08:04:03.382Z",
+      "last_pushed_at": "2026-12-06T08:06:39.333Z",
       "language": "python",
-      "lines": 22
+      "lines": 26
     }
   }
 }

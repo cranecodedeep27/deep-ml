@@ -12,12 +12,13 @@ def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) ->
         
     # сколько объектов должно быть в одном фолде.
     one_fold = n_samples // k
-    remander = n_samples % k  # остаток от деления.
+    remainder = n_samples % k  # остаток от деления.
+    # remainder - это кол-во фолдов, которым необходимов выделить ещё по одному объекту.
     
     # цикл, надо разбить объекты по фолдам, записав в массив crossing_list.
     start = 0  # индекс начала окна.
     for i in range(k):
-        if i < remander:
+        if i < remainder:
             fold_size = one_fold + 1
         else:
             fold_size = one_fold

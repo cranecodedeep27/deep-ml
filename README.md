@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 32 problems · 0 labs · 0 math · 0 intuition
+**33** solved · 32 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-01 | [solution](problems/0017-k-means-clustering) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-02 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-13 | [solution](problems/0020-decision-tree-learning) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-14 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 
 ---
 
